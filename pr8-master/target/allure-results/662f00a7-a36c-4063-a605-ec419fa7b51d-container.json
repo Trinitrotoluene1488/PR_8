@@ -1,0 +1,1 @@
+{"uuid":"662f00a7-a36c-4063-a605-ec419fa7b51d","name":"com.demoqa.base.BaseTest.setUp","children":["495d066c-c6eb-4a73-8926-a11537d57d84"],"description":"","befores":[{"name":"setUp","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1766900023955,"stop":1766900032851}],"afters":[],"start":1766900023954,"stop":1766900032851}

@@ -1,0 +1,16 @@
+com\demoqa\tests\UploadDownloadTests.class
+com\demoqa\tests\BrowserWindowsTests.class
+com\demoqa\pages\AlertsPage.class
+com\demoqa\pages\UploadDownloadPage.class
+com\demoqa\tests\ButtonsTests.class
+com\demoqa\tests\TextBoxTests.class
+com\demoqa\pages\DatePickerPage.class
+com\demoqa\utils\Attachments.class
+com\demoqa\base\BasePage.class
+com\demoqa\base\BaseTest.class
+com\demoqa\pages\TextBoxPage.class
+com\demoqa\pages\ButtonsPage.class
+com\demoqa\tests\SimpleTextBoxTest.class
+com\demoqa\tests\DatePickerTests.class
+com\demoqa\pages\BrowserWindowsPage.class
+com\demoqa\tests\AlertsTests.class
